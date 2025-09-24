@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <!-- navbar section  -->
+<nav class="navbar navbar-expand-lg bg-body-tertiary z-3  position-fixed sticky-top  rounded-pill px-4 py-3 bg-opacity-50" data-bs-theme="dark">
+    <div class="container-fluid">
+        <img class="nav-logo " src="./imgs/coffee-beans.png" alt="">
+        <a class="navbar-brand fs-2 px-2 fw-bolder" href="#">Barista</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 fs-4">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                </li>
+                <li class="nav-item ">
+                    <a class="nav-link text-capitalize" href="#about">about</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-capitalize" href="#menu">Our Menu</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-capitalize" href="#reviews">Reviews</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link text-capitalize" href="#contact">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="text-capitalize mx-2 btn btn-outline-info rounded-pill px-5 py-3" href="#">Reservation </a>
+                </li>
+                 
+            </ul>
+            <!-- <form class="d-flex" role="search">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form> -->
+        </div>
+    </div>
+</nav>
+ 
+<!-- Slider section  -->
+<div class="slider-section position-relative min-vh-100" >
+    <div class="main-slider  position-absolute  start-0 ">
+        <div id="carouselExampleFade" class="carousel slide carousel-fade vh-100" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item vh-100 overflow-hidden active">
+                    <img src="./imgs/happy-loving-couple-bakers-drinking-coffee-looking-notebook.jpg"
+                        class="d-block w-100 min-vh-100" alt="...">
+                </div>
+                <div class="carousel-item vh-100 overflow-hidden">
+                    <img src="./imgs/happy-waitress-giving-coffee-customers-while-serving-them-coffee-shop.jpg"
+                        class="d-block w-100 min-vh-100" alt="...">
+                </div>
+                <div class="carousel-item vh-100 overflow-hidden">
+                    <img src="./imgs/young-female-barista-wear-face-mask-serving-take-away-hot-coffee-paper-cup-consumer-cafe.jpg"
+                        class="d-block w-100 min-vh-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleFade"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <div class="slider-data text-center   position-absolute mt-5 top-50 start-50 translate-middle z-3">
+        <div class="slider-data2 text-white position-relative">
+            <p>welcome to Barista.co</p>
+            <h1 class="display-1 fw-bolder">Cafe Klang</h1>
+            <h3 class="fs-4 lead ">your favourite coffee daily lives.</h3>
+            <a class="btn m-2 btn-outline-light border-0 rounded-pill" href="#">Our Story</a>
+            <a class="btn btn-danger rounded-pill " href="#">Check Menu</a>
+        </div>
+    </div>
+</div>
+
+</div>
+
+<!-- About Section -->
+<section class="about-section py-5" id="about">
+  <div class="container">
+    <div class="row align-items-center">
+      
+      <div class="col-lg-6 mb-4 mb-lg-0">
+        <div class="video-wrapper p-3 bg-white rounded-4 shadow">
+          <video class="w-100 rounded-4" autoplay muted loop playsinline>
+            <source src="./imgs/videos/pexels-mike-jones-9046237.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+      
+      <!-- Right Side: Text -->
+      <div class="col-lg-6 text-white">
+        <p class="fst-italic text-warning">Barista.co</p>
+        <h2 class="fw-bold display-5">Cafe KL</h2>
+        <p>
+          The café had been in the town for as long as anyone could remember, 
+          and it had become a beloved institution among the locals.
+        </p>
+        <p>
+          The café was run by a friendly and hospitable couple, Mr. and Mrs. Johnson. 
+          Barista Cafe is free Bootstrap 5 HTML layout provided by 
+          <span class="text-warning">Tooplate</span>.
+        </p>
+        <a href="#" class="btn btn-outline-light rounded-pill px-4 py-2">Meet Baristas</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Meet People Section -->
+<section class="meet-people-section py-5">
+  <div class="container">
+    <!-- Title -->
+    <div class="text-center mb-5">
+      <p class="text-white-50 fst-italic">Creative Baristas</p>
+      <h2 class="text-white fw-bold display-5">Meet People</h2>
+    </div>
+
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card person-card border-0 rounded-4 overflow-hidden">
+          <div class="card-img position-relative">
+            <img src="./imgs/team/portrait-elegant-old-man-wearing-suit.jpg" class="w-100" alt="Steve">
+            <div class="gradient-overlay"></div>
+            <div class="card-info position-absolute bottom-0 start-0 p-3">
+              <h5 class="text-white fw-bold mb-1">
+                Steve <span class="badge bg-warning text-dark">Boss</span>
+              </h5>
+              <p class="text-white-50 mb-0">your favourite coffee daily lives tempor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card person-card border-0 rounded-4 overflow-hidden">
+          <div class="card-img position-relative">
+            <img src="./imgs/team/cute-korean-barista-girl-pouring-coffee-prepare-filter-batch-brew-pour-working-cafe.jpg" class="w-100" alt="Sandra">
+            <div class="gradient-overlay"></div>
+            <div class="card-info position-absolute bottom-0 start-0 p-3">
+              <h5 class="text-white fw-bold mb-1">
+                Sandra <span class="badge bg-warning text-dark">Manager</span>
+              </h5>
+              <p class="text-white-50 mb-0">your favourite coffee daily lives.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card person-card border-0 rounded-4 overflow-hidden">
+          <div class="card-img position-relative">
+            <img src="./imgs/team/small-business-owner-drinking-coffee.jpg" class="w-100" alt="Jackson">
+            <div class="gradient-overlay"></div>
+            <div class="card-info position-absolute bottom-0 start-0 p-3">
+              <h5 class="text-white fw-bold mb-1">
+                Jackson <span class="badge bg-warning text-dark">Senior</span>
+              </h5>
+              <p class="text-white-50 mb-0">your favourite coffee daily lives.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-6 col-lg-3">
+        <div class="card person-card border-0 rounded-4 overflow-hidden">
+          <div class="card-img position-relative">
+            <img src="./imgs/team/smiley-business-woman-working-cashier.jpg" class="w-100" alt="Michelle">
+            <div class="gradient-overlay"></div>
+            <div class="card-info position-absolute bottom-0 start-0 p-3">
+              <h5 class="text-white fw-bold mb-1">
+                Michelle <span class="badge bg-warning text-dark">Barista</span>
+              </h5>
+              <p class="text-white-50 mb-0">your favourite coffee daily consectetur.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Menu Section -->
+<section id="menu" class="our-menu-section py-5">
+  <div class="container">
+    <div class="row g-4">
+      
+      <!-- Breakfast Menu -->
+      <div class="col-lg-6">
+        <div class="menu-box p-4 rounded-4">
+          <p class="text-white-50 fst-italic">Delicious Menu</p>
+          <h2 class="text-white fw-bold mb-4">Breakfast</h2>
+
+          <!-- Item -->
+          <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-3">
+            <div>
+              <h5 class="text-white mb-0">Pancakes</h5>
+              <small class="text-white-50">Fresh brewed coffee and steamed milk</small>
+            </div>
+            <span class="text-warning fw-bold">$12.50</span>
+          </div>
+
+          <!-- Item with discount -->
+          <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-3">
+            <div>
+              <h5 class="text-white mb-0">Toasted Waffle</h5>
+              <small class="text-white-50">Brewed coffee and steamed milk</small>
+            </div>
+            <div>
+              <span class="text-decoration-line-through text-white-50 me-2">$16.50</span>
+              <span class="text-warning fw-bold">$12.00</span>
+            </div>
+          </div>
+
+          <!-- Item with Recommend badge -->
+          <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-3">
+            <div>
+              <h5 class="text-white mb-0">
+                Fried Chips <span class="badge bg-warning text-dark">Recommend</span>
+              </h5>
+              <small class="text-white-50">Rich Milk and Foam</small>
+            </div>
+            <span class="text-warning fw-bold">$15.00</span>
+          </div>
+
+          <!-- More Items -->
+          <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-3">
+            <div>
+              <h5 class="text-white mb-0">Pancakes</h5>
+              <small class="text-white-50">Fresh brewed coffee and steamed milk</small>
+            </div>
+            <span class="text-warning fw-bold">$12.50</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <div>
+              <h5 class="text-white mb-0">Banana Cakes</h5>
+              <small class="text-white-50">Fresh brewed coffee and steamed milk</small>
+            </div>
+            <span class="text-warning fw-bold">$18.00</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Coffee Menu -->
+      <div class="col-lg-6">
+        <div class="menu-box p-4 rounded-4">
+          <p class="text-white-50 fst-italic">Favourite Menu</p>
+          <h2 class="text-white fw-bold mb-4">Coffee</h2>
+
+          <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-3">
+            <div>
+              <h5 class="text-white mb-0">Latte</h5>
+              <small class="text-white-50">Fresh brewed coffee and steamed milk</small>
+            </div>
+            <div>
+              <span class="text-decoration-line-through text-white-50 me-2">$12.50</span>
+              <span class="text-warning fw-bold">$7.50</span>
+            </div>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-3">
+            <div>
+              <h5 class="text-white mb-0">
+                White Coffee <span class="badge bg-warning text-dark">Recommend</span>
+              </h5>
+              <small class="text-white-50">Brewed coffee and steamed milk</small>
+            </div>
+            <span class="text-warning fw-bold">$5.90</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-3">
+            <div>
+              <h5 class="text-white mb-0">Chocolate Milk</h5>
+              <small class="text-white-50">Rich Milk and Foam</small>
+            </div>
+            <span class="text-warning fw-bold">$5.50</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center border-bottom border-secondary pb-2 mb-3">
+            <div>
+              <h5 class="text-white mb-0">Greentea</h5>
+              <small class="text-white-50">Fresh brewed coffee and steamed milk</small>
+            </div>
+            <span class="text-warning fw-bold">$7.50</span>
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center">
+            <div>
+              <h5 class="text-white mb-0">Dark Chocolate</h5>
+              <small class="text-white-50">Fresh brewed coffee and steamed milk</small>
+            </div>
+            <span class="text-warning fw-bold">$7.25</span>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Reviwes section -->
+<section id="reviews" class="py-5" style="background-color:  #7c5c52;">
+  <div class="container">
+    <div class="text-center mb-5 text-white">
+      <h2>Customer Reviews</h2>
+      <p >What our customers are saying</p>
+    </div>
+
+    <!-- Card 1 -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-5">
+        <div class="card review-card border-0 shadow mx-auto">
+          <div class="review-img" style="background-image: url('./imgs/mid-section-waitress-wiping-espresso-machine-with-napkin-cafa-c.jpg');">
+            <div class="review-person">
+              <img src="./imgs/reviews/young-beautiful-woman-pink-warm-sweater-natural-look-smiling-portrait-isolated-long-hair.jpg" alt="Person" class="rounded-circle me-2 person-img">
+              <h5 class="mb-0 text-white">Sarah Johnson</h5>
+            </div>
+          </div>
+          <div class="card-body text-center">
+            <p>The best coffee I've ever had! The place is cozy and the staff are so friendly.</p>
+          </div>
+          <div class="rating text-center text-white mb-3">
+           4.5 Rating:
+          <span>⭐ ⭐ ⭐ ⭐ ⭐</span>
+          </div>
+
+        </div>
+      </div>
+      <div class="col-md-2 text-center d-none d-md-block">
+        <div class="divider"></div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="row align-items-center mb-5 flex-md-row-reverse">
+      <div class="col-md-5">
+        <div class="card review-card border-0 shadow mx-auto">
+          <div class="review-img" style="background-image: url('./imgs/mid-section-waitress-wiping-espresso-machine-with-napkin-cafa-c.jpg');">
+            <div class="review-person">
+              <img src="./imgs/reviews/senior-man-white-sweater-eyeglasses.jpg" alt="Person" class="rounded-circle me-2 person-img">
+              <h5 class="mb-0 text-white">Michael Lee</h5>
+            </div>
+          </div>
+          <div class="card-body text-center">
+            <p class="text-white">I love coming here every morning. The aroma of fresh coffee is unbeatable.</p>
+          </div>
+          <div class="rating text-center text-white mb-3">
+              4.5 Rating:
+          <span class="ms-2">⭐ ⭐ ⭐ ⭐ ⭐</span>
+          </div>
+
+        </div>
+      </div>
+      <div class="col-md-2 text-center d-none d-md-block">
+        <div class="divider"></div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="row align-items-center mb-5">
+      <div class="col-md-5">
+        <div class="card review-card border-0 shadow mx-auto">
+          <div class="review-img" style="background-image: url('./imgs/mid-section-waitress-wiping-espresso-machine-with-napkin-cafa-c.jpg');">
+            <div class="review-person">
+              <img src="./imgs/reviews/young-woman-with-round-glasses-yellow-sweater.jpg" alt="Person" class="rounded-circle me-2 person-img">
+              <h5 class="mb-0 text-white">Emma Wilson</h5>
+            </div>
+          </div>
+          <div class="card-body text-center">
+            <p>Amazing pastries and top-notch coffee! Highly recommend to all coffee lovers.</p>
+          </div>
+          <div class="rating text-center text-white mb-3">
+              4.5 Rating:
+          <span class="ms-2">⭐ ⭐ ⭐ ⭐ ⭐</span>
+        </div>
+      </div>
+      <div class="col-md-2 text-center d-none d-md-block">
+        <div class="divider"></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- last section -->
+<section id="contact" class="last-sec">
+  <div class="overlay">
+    <h2 class="contact-title text-center">Contact Us</h2>
+    <div class="contact-container">
+      
+      <div class="div-one text-white">
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name">
+          </div>
+          <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Your Email">
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="3" placeholder="Your Message"></textarea>
+          </div>
+          <button type="submit" class="form-button btn">Send</button>
+        </form>
+      </div>
+
+      <!-- MAP-->
+      <div class="div-two">
+        <div class="map-div">
+          <iframe src="https://maps.google.com/maps?q=cairo&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- footer -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Where to find us?</h3>
+      <p>Bandra West, Mumbai, Maharashtra 400050, India</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p><strong>Phone:</strong> (65) 305 2409 671</p>
+      <p><strong>Email:</strong> hello@barista.co</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Opening Hours</h3>
+      <p>Monday - Friday: 9:00 - 18:00</p>
+      <p>Saturday: 11:00 - 16:30</p>
+      <p>Sunday: Closed</p>
+    </div>
+
+    <div class="footer-section">
+      <h3>Follow Us</h3>
+      <a href="https://facebook.com" target="_blank">Facebook</a> |
+      <a href="https://twitter.com" target="_blank">Twitter</a> |
+      <a href="https://wa.me/201234567890" target="_blank">WhatsApp</a>
+    </div>
+  </div>
+  <p class="footer-bottom">Copyright © Barista Cafe 2048 - Design: Tooplate</p>
+</footer>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
