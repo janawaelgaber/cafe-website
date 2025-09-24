@@ -1,0 +1,293 @@
+/* navbar section  */
+.nav-logo{
+    width: 50px;
+    filter: invert();
+   
+}
+.navbar{
+    width:90%;
+    top:50px;
+    left:5%;
+}
+/* slider Section  */
+@keyframes slide1 {
+    0%{transform: scale(1.3);}
+    100%{transform: scale(1);}
+}
+.carousel-item img{
+    animation:slide1 6s ease-in-out ;
+}
+.slider-data2::after{
+    content: "";
+    position: absolute;
+    width: 70%;
+    height: 150%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%) rotate(45deg);;
+    background-color: rgba(0, 0, 0, 0.534);
+    border-radius: 10%;
+    z-index: -1;
+
+}
+.about-section {
+  background-color: #4b2e17;
+  height: 100vh;
+}
+
+.video-wrapper {
+  transform: rotate(0deg);
+}
+
+.video-wrapper video {
+  display: block;
+  object-fit: cover;
+  max-height: 600px; 
+}
+.meet-people-section {
+  background-color: #b8793d;
+  height: 100vh;
+}
+
+.person-card img {
+  height: 400px; 
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.person-card:hover img {
+  transform: scale(1.05);
+}
+
+.gradient-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 60%;
+  background: linear-gradient(to top, rgba(217, 125, 39, 0.9), transparent);
+}
+
+.card-info {
+  z-index: 2;
+}
+.our-menu-section {
+  background: url('../imgs/happy-waitress-giving-coffee-customers-while-serving-them-coffee-shop.jpg') center/cover no-repeat;
+  position: relative;
+  height: 100vh;
+}
+
+.our-menu-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.our-menu-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.menu-box {
+  background-color: rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(3px);
+  border-radius: 20px;
+}
+
+.review-card {
+  background-color:#9d721b81;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 350px;
+}
+
+.review-img {
+  background-size: cover;
+  background-position: center;
+  height: 200px;
+  position: relative;
+}
+
+.review-person {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.person-img {
+  width: 45px;
+  height: 45px;
+  object-fit: cover;
+  border: 2px solid  #7c5c52;
+}
+
+.divider {
+  width: 2px;
+  height: 150px;
+  background-color: #7c5c52; 
+  margin: 0 auto;
+}
+
+.image-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px; 
+}
+
+.image-container img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.divider {
+    width: 6px;         
+    background-color: #ccc; 
+    height: 150px;    
+}
+#reviews {
+  background-color: #d9c6b0;
+  color:white;
+}
+
+
+.last-sec {
+  position: relative;
+  background-image: url(../imgs/young-female-barista-wear-face-mask-serving-take-away-hot-coffee-paper-cup-consumer-cafe.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  height: 100vh;
+  width: 100%;
+}
+
+.last-sec::after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  bottom: 0px;
+  background: linear-gradient(#513a2280, #624423ba, #935616);
+  height: 100%;
+  width: 100%;
+}
+
+.overlay {
+  position: relative;
+  z-index: 1;
+  padding: 50px 20px;
+}
+
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: white; 
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap; 
+}
+
+.div-one {
+  flex: 1;
+  min-width: 300px;
+  max-width: 400px;
+}
+
+.div-two {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.form-button {
+  color: #ffffff;
+  background-color: #e37500;
+  border-radius: 10px;
+  padding: 10px 20px;
+  display: block;
+  margin: auto;
+}
+
+.form-control {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+}
+
+.form-control:hover {
+  background-color: #e37500;
+  border-color: #e37500;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: white !important;
+}
+
+.map-div iframe {
+  border-radius: 20px;
+  height: 250px; 
+  width: 100%;
+  border: none;
+}
+
+/* Footer */
+footer {
+  background-color: #BC6C25;
+  color: #fff;
+  padding: 40px 20px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+.footer-section h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #f3f1ea;
+}
+
+.footer-section p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.footer-section a {
+  color: #e0dfdb;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.footer-section a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #f5f2ec;
+  padding-top: 15px;
+}
+
